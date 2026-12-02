@@ -1,12 +1,12 @@
 # 💰#SriLanka 🇱🇰 Treasury Press Releases `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_13:18:21-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_14:16:41-green)
 
 [https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases)
 
 A Sri Lanka Treasury press release shares key govt financial updates—on budgets, debt, or policy—vital for transparency, guiding investors, citizens, and markets on the nation’s economic direction.
 
-- [**188** documents](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases) (**185.6 MB**), from **2015-09-08** to **2026-11-27**, scraped from [https://www.treasury.gov.lk](https://www.treasury.gov.lk)
+- [**190** documents](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases) (**185.9 MB**), from **2015-09-08** to **2026-12-01**, scraped from [https://www.treasury.gov.lk](https://www.treasury.gov.lk)
 
 - In **JSON**, **PDF** (99%), **TXT** (99%) & **🤗 Hugging Face** (99%)
 
@@ -19,13 +19,13 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 ```json
 {
     "doc_type": "lk_treasury_press_releases",
-    "doc_id": "2026-11-27-2202bf",
-    "num": "2202bf",
-    "date_str": "2026-11-27",
-    "description": "Financial Assistance of USD 100 Million from the Asian Development Bank (ADB) for the Implementation of the Promoting Resilience and Opportunity for Inclusive Recovery Program (Sub Program 01)",
+    "doc_id": "2026-12-01-b19567",
+    "num": "b19567",
+    "date_str": "2026-12-01",
+    "description": "\u0daf\u0dda\u0dc1\u0d9c\u0dd4\u0dab\u0dd2\u0d9a \u0db6\u0dbd\u0db4\u0dd1\u0db8\u0dca\u0dc0\u0dbd\u0da7 \u0d94\u0dbb\u0ddc\u0dad\u0dca\u0dad\u0dd4 \u0daf\u0dd9\u0db1 \u0dad\u0dd2\u0dbb\u0dc3\u0dbb \u0da2\u0dbd \u0dc3\u0db8\u0dca\u0db4\u0dcf\u0daf\u0db1 \u0dc4\u0dcf \u0dc3\u0db1\u0dd3\u0db4\u0dcf\u0dbb\u0d9a\u0dca\u0dc2\u0d9a \u0dc0\u0dca\u200d\u0dba\u0dcf\u0db4\u0dd8\u0dad\u0dd2\u0dba \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0dc3\u0db3\u0dc4\u0dcf \u0d86\u0dc3\u0dd2\u0dba\u0dcf\u0db1\u0dd4 \u0dc3\u0d82\u0dc0\u0dbb\u0dca\u0db0\u0db1 \u0db6\u0dd0\u0d82\u0d9a\u0dd4\u0dc0\u0dda (ADB) \u0db8\u0dd6\u0dbd\u0dca\u200d\u0dba \u0d86\u0db0\u0dcf\u0dbb",
     "url_metadata": "https://www.treasury.gov.lk//web/press-releases/section/2026",
-    "lang": "en",
-    "url_pdf": "https://www.treasury.gov.lk//api/file/4a2cf6a3-5715-411e-a0b6-88b1c0349f72"
+    "lang": "si",
+    "url_pdf": "https://www.treasury.gov.lk//api/file/c5b97f7f-9bd1-4e6b-bf6a-ef14bf732490"
 }
 ```
 
@@ -40,6 +40,8 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 
 ## 🆕 20 Latest documents
 
+- 2026-12-01 | `b19567` | දේශගුණික බලපෑම්වලට ඔරොත්තු දෙන තිරසර ජල සම්පාදන හා සනීපාරක්ෂක ව්‍යාපෘතිය ක්‍රියාත්මක කිරීම සඳහා ආසියානු සංවර්ධන බැංකුවේ (ADB) මූල්‍ය ආධාර | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-01-b19567)
+- 2026-12-01 | `3ddf61` | Financial Assistance from the Asian Development Bank (ADB) for the Implementation of the Climate Resilient Sustainable Water Supply and Sanitation Project | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-01-3ddf61)
 - 2026-11-27 | `2202bf` | Financial Assistance of USD 100 Million from the Asian Development Bank (ADB) for the Implementation of the Promoting Resilience and Opportunity for Inclusive Recovery Program (Sub Program 01) | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-11-27-2202bf)
 - 2026-11-27 | `172b1f` | S&P Global Ratings Upgrades Sri Lanka’s Sovereign Credit Ratings to ‘B−/B’ | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-11-27-172b1f)
 - 2026-11-26 | `bd9e72` | ක්ෂුද්‍ර, කුඩා හා මධ්‍ය පරිමාණ ව්‍යවසාය (MSME) සඳහා ශක්තිමත් සහ අන්තර්ග්‍රහණයක් සහිත මූල්‍ය පරිසර පද්ධතියක් ගොඩනැගීමේ ආංශික සංවර්ධන වැඩසටහන (උපවැඩසටහන 1) ක්‍රියාත්මක කිරීම සඳහා ආසියානු සංවර්ධන බැංකුවෙන් මූල්‍ය සහාය | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-11-26-bd9e72)
@@ -58,8 +60,6 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 - 2026-10-05 | `c79636` | මැද පෙරදිග යුද්ධමය වාතාවරණය හේතුවෙන් බලපෑමට ලක් වූ ජනතාවට තවදුරටත් සහන සැලසීමේ වැඩසටහන | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-05-c79636)
 - 2026-10-05 | `4aa2b6` | மத்திய கிழக்கில் நிலவும் போர்ச் சூழலால் பாதிக்கப்பட்ட மக்களுக்கு நிவாரணம் வழங்கும் நிகழ்ச்சித்திட்டத்தைத் தொடர்ந்து முன்னெடுத்தல் | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-05-4aa2b6)
 - 2026-10-05 | `0261d5` | Continuation of the Programme for Provision of Relief to People Affected by the War Situation in the Middle East -English | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-05-0261d5)
-- 2026-10-02 | `9deefc` | IRD implemented the facilitation of Web API integration with RAMIS by publishing the guidelines for VAT return filing. | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-02-9deefc)
-- 2026-09-22 | `2a26a1` | Fitch Ratings Upgrades Sri Lanka to ‘B-‘with a Stable Outlook | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-09-22-2a26a1)
 
 ---
 
