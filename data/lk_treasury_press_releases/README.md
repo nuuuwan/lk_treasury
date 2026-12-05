@@ -1,12 +1,12 @@
 # 💰#SriLanka 🇱🇰 Treasury Press Releases `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--05_08:07:30-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--05_09:08:22-green)
 
 [https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases)
 
 A Sri Lanka Treasury press release shares key govt financial updates—on budgets, debt, or policy—vital for transparency, guiding investors, citizens, and markets on the nation’s economic direction.
 
-- [**191** documents](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases) (**186.6 MB**), from **2015-09-08** to **2026-12-03**, scraped from [https://www.treasury.gov.lk](https://www.treasury.gov.lk)
+- [**193** documents](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases) (**186.9 MB**), from **2015-09-08** to **2026-12-04**, scraped from [https://www.treasury.gov.lk](https://www.treasury.gov.lk)
 
 - In **JSON**, **PDF** (99%), **TXT** (99%) & **🤗 Hugging Face** (99%)
 
@@ -19,13 +19,13 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 ```json
 {
     "doc_type": "lk_treasury_press_releases",
-    "doc_id": "2026-12-03-861d04",
-    "num": "861d04",
-    "date_str": "2026-12-03",
-    "description": "IMF Approves Seventh Review of Sri Lanka's Reform Programme and Releases US$340 Million",
+    "doc_id": "2026-12-04-cc145b",
+    "num": "cc145b",
+    "date_str": "2026-12-04",
+    "description": "\u0da2\u0dcf\u0dad\u0dd2\u0d9a \u0db4\u0dca\u200d\u0dbb\u0dc3\u0db8\u0dca\u0db4\u0dcf\u0daf\u0db1 \u0d9a\u0ddc\u0db8\u0dd2\u0dc2\u0db1\u0dca \u0dc3\u0db7\u0dcf\u0dc0 \u0dc0\u0dd2\u0dc3\u0dd2\u0db1\u0dca \u0dc0\u0dd2\u0db8\u0db0\u0dca\u200d\u0dba\u0d9c\u0dad \u0db4\u0dca\u200d\u0dbb\u0dc3\u0db8\u0dca\u0db4\u0dcf\u0daf\u0db1\u0dba \u0dc3\u0dc4 \u0db4\u0dd4\u0dc5\u0dd4\u0dbd\u0dca \u0db4\u0dca\u200d\u0dbb\u0da2\u0dcf \u0dc3\u0dc4\u0db7\u0dcf\u0d9c\u0dd2\u0dad\u0dca\u0dc0\u0dba \u0db4\u0dc4\u0dc3\u0dd4 \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0dc3\u0db3\u0dc4\u0dcf \u0d85\u0dad\u0dd2\u0dbb\u0dda\u0d9a \u0db8\u0dcf\u0dbb\u0dca\u0d9c\u0ddd\u0db4\u0daf\u0dda\u0dc1 \u0db1\u0dd2\u0d9a\u0dd4\u0dad\u0dca \u0d9a\u0dbb\u0dba\u0dd2",
     "url_metadata": "https://www.treasury.gov.lk//web/press-releases/section/2026",
-    "lang": "en",
-    "url_pdf": "https://www.treasury.gov.lk//api/file/35a042d5-ae9c-417d-95e9-ec70442c38fc"
+    "lang": "si",
+    "url_pdf": "https://www.treasury.gov.lk//api/file/047b85b7-42a3-4dcf-bf93-f065553fa38e"
 }
 ```
 
@@ -40,6 +40,8 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 
 ## 🆕 20 Latest documents
 
+- 2026-12-04 | `cc145b` | ජාතික ප්‍රසම්පාදන කොමිෂන් සභාව විසින් විමධ්‍යගත ප්‍රසම්පාදනය සහ පුළුල් ප්‍රජා සහභාගිත්වය පහසු කිරීම සඳහා අතිරේක මාර්ගෝපදේශ නිකුත් කරයි | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-04-cc145b)
+- 2026-12-04 | `29b144` | National Procurement Commission Issues Supplements to Facilitate Decentralised Procurement and Wider Community Participation | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-04-29b144)
 - 2026-12-03 | `861d04` | IMF Approves Seventh Review of Sri Lanka's Reform Programme and Releases US$340 Million | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-03-861d04)
 - 2026-12-01 | `b19567` | දේශගුණික බලපෑම්වලට ඔරොත්තු දෙන තිරසර ජල සම්පාදන හා සනීපාරක්ෂක ව්‍යාපෘතිය ක්‍රියාත්මක කිරීම සඳහා ආසියානු සංවර්ධන බැංකුවේ (ADB) මූල්‍ය ආධාර | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-01-b19567)
 - 2026-12-01 | `3ddf61` | Financial Assistance from the Asian Development Bank (ADB) for the Implementation of the Climate Resilient Sustainable Water Supply and Sanitation Project | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-01-3ddf61)
@@ -58,8 +60,6 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 - 2026-10-08 | `6a341c` | පියැසිපාදක සූර්ය බලශක්තිය එක් කිරීමේ සහ අථත්‍ය ශුද්ධ මනුකරණය පිළිබඳ ව්‍යාපෘතිය සඳහා යුරෝපා සංගමය හා ජපන් රජයේ ප්‍රධාන සංරචකයක් සහිතව ආසියානු සංවර්ධන බැංකුවෙන් (ADB) මූල්‍ය ආධාර ලබා ගැනීම | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-08-6a341c)
 - 2026-10-08 | `4caed4` | Government Securities Trade  Summary E 07.10.2026 | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-08-4caed4)
 - 2026-10-08 | `0c397b` | Government Securities Trade  Summary S 07.10.2026 | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-08-0c397b)
-- 2026-10-05 | `c79636` | මැද පෙරදිග යුද්ධමය වාතාවරණය හේතුවෙන් බලපෑමට ලක් වූ ජනතාවට තවදුරටත් සහන සැලසීමේ වැඩසටහන | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-05-c79636)
-- 2026-10-05 | `4aa2b6` | மத்திய கிழக்கில் நிலவும் போர்ச் சூழலால் பாதிக்கப்பட்ட மக்களுக்கு நிவாரணம் வழங்கும் நிகழ்ச்சித்திட்டத்தைத் தொடர்ந்து முன்னெடுத்தல் | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-05-4aa2b6)
 
 ---
 
