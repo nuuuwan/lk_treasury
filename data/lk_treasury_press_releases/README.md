@@ -1,12 +1,12 @@
 # 💰#SriLanka 🇱🇰 Treasury Press Releases `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_19:07:41-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_20:07:09-green)
 
 [https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases)
 
 A Sri Lanka Treasury press release shares key govt financial updates—on budgets, debt, or policy—vital for transparency, guiding investors, citizens, and markets on the nation’s economic direction.
 
-- [**197** documents](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases) (**189.0 MB**), from **2015-09-08** to **2026-12-22**, scraped from [https://www.treasury.gov.lk](https://www.treasury.gov.lk)
+- [**198** documents](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases) (**190.7 MB**), from **2015-09-08** to **2026-12-31**, scraped from [https://www.treasury.gov.lk](https://www.treasury.gov.lk)
 
 - In **JSON**, **PDF** (99%), **TXT** (99%) & **🤗 Hugging Face** (99%)
 
@@ -19,13 +19,13 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 ```json
 {
     "doc_type": "lk_treasury_press_releases",
-    "doc_id": "2026-12-22-839fd9",
-    "num": "839fd9",
-    "date_str": "2026-12-22",
-    "description": "\u0da9\u0dd2\u0da2\u0dd2\u0da7\u0dbd\u0dca \u0db4\u0dbb\u0dd2\u0dc0\u0dbb\u0dca\u0dad\u0db1\u0dba \u0dc0\u0dda\u0d9c\u0dc0\u0dad\u0dca \u0d9a\u0dd2\u0dbb\u0dd3\u0db8\u0dda \u0dc0\u0dca\u200d\u0dba\u0dcf\u0db4\u0dd8\u0dad\u0dd2\u0dba \u0d9a\u0dca\u200d\u0dbb\u0dd2\u0dba\u0dcf\u0dad\u0dca\u0db8\u0d9a \u0d9a\u0dd2\u0dbb\u0dd3\u0db8 \u0dc3\u0db3\u0dc4\u0dcf \u0d86\u0dc3\u0dd2\u0dba\u0dcf\u0db1\u0dd4 \u0dc3\u0d82\u0dc0\u0dbb\u0dca\u0db0\u0db1 \u0db6\u0dd0\u0d82\u0d9a\u0dd4\u0dc0 (ADB) \u0dc0\u0dd9\u0dad\u0dd2\u0db1\u0dca \u0db8\u0dd6\u0dbd\u0dca\u200d\u0dba \u0dc3\u0dc4\u0dba",
+    "doc_id": "2026-12-31-de4f44",
+    "num": "de4f44",
+    "date_str": "2026-12-31",
+    "description": "2027 \u0dc0\u0dbb\u0dca\u0dc2\u0dba\u0dda \u0d85\u0dba\u0dc0\u0dd0\u0dba \u0db8\u0d9f\u0dd2\u0db1\u0dca \u0dc0\u0dd9\u0db1\u0dca \u0d9a\u0dbb \u0d87\u0dad\u0dd2 \u0dc0\u0dd2\u0dba\u0daf\u0db8\u0dca \u0daf\u0dd0\u0dbb\u0dd3\u0db8 \u0db4\u0dd2\u0dc5\u0dd2\u0db6\u0db3 \u0d85\u0dba \u0dc0\u0dd0\u0dba \u0da0\u0d9a\u0dca\u200d\u0dbb\u0dbd\u0dda\u0d9b\u0dba  \u0db1\u0dd2\u0d9a\u0dd4\u0dad\u0dca \u0d9a\u0dd2\u0dbb\u0dd3\u0db8",
     "url_metadata": "https://www.treasury.gov.lk//web/press-releases/section/2026",
     "lang": "si",
-    "url_pdf": "https://www.treasury.gov.lk//api/file/7416ed62-b8df-4059-91ba-a07fa9664cf4"
+    "url_pdf": "https://www.treasury.gov.lk//api/file/767d5d57-45b2-4032-b5f8-29bc5f5b3f9f"
 }
 ```
 
@@ -40,6 +40,7 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `de4f44` | 2027 වර්ෂයේ අයවැය මඟින් වෙන් කර ඇති වියදම් දැරීම පිළිබඳ අය වැය චක්‍රලේඛය  නිකුත් කිරීම | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-31-de4f44)
 - 2026-12-22 | `839fd9` | ඩිජිටල් පරිවර්තනය වේගවත් කිරීමේ ව්‍යාපෘතිය ක්‍රියාත්මක කිරීම සඳහා ආසියානු සංවර්ධන බැංකුව (ADB) වෙතින් මූල්‍ය සහය | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-22-839fd9)
 - 2026-12-22 | `828260` | Financial Assistance from the Asian Development Bank (ADB) for the Implementation of the Advancing Digital Transformation Project | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-22-828260)
 - 2026-12-09 | `b89a04` | කෘෂිකාර්මික අගය දාම මූල්‍යකරණ හා වාණිජකරණ අංශ සංවර්ධන වැඩසටහන ක්‍රියාත්මක කිරීම සඳහා ආසියානු සංවර්ධන  බැංකුවෙන් මූල්‍ය සහාය | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-12-09-b89a04)
@@ -59,7 +60,6 @@ A Sri Lanka Treasury press release shares key govt financial updates—on budget
 - 2026-11-05 | `c1675f` | National Single Window for Trade Goes Live from Today | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-11-05-c1675f)
 - 2026-10-28 | `27b251` | Workshop on Sri Lanka’s National Disaster Risk Financing Strategy | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-28-27b251)
 - 2026-10-16 | `2fbde4` | Pre-Bid Meeting: Domestic Dollar Bond (DDB) 2026 | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-16-2fbde4)
-- 2026-10-12 | `3075bf` | Offer Document | Domestic Dollar Bonds (DDBs) | [data](https://github.com/nuuuwan/lk_treasury/tree/data_lk_treasury_press_releases/data/lk_treasury_press_releases/2020s/2026/2026-10-12-3075bf)
 
 ---
 
